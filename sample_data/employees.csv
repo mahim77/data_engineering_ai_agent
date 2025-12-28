@@ -1,0 +1,501 @@
+employee_id,full_name,department,job_title,hire_date,salary,manager_id,office_location,employment_type
+1,Employee 1,Engineering,Senior,2022-05-25,141352.27,,London,Full-time
+2,Employee 2,HR,Junior,2021-05-12,47589.35,499.0,Tokyo,Part-time
+3,Employee 3,Finance,Senior,2022-01-29,63606.87,106.0,Berlin,Part-time
+4,Employee 4,Finance,Senior,2021-10-20,77539.11,100.0,Berlin,Full-time
+5,Employee 5,HR,Senior,2015-05-09,126032.28,194.0,London,Full-time
+6,Employee 6,Engineering,Junior,2016-04-25,139429.16,495.0,London,Contract
+7,Employee 7,Marketing,Manager,2018-11-05,89696.52,,Tokyo,Full-time
+8,Employee 8,Finance,Lead,2018-11-21,71474.05,279.0,London,Full-time
+9,Employee 9,Finance,Specialist,2020-06-05,78853.18,231.0,Berlin,Contract
+10,Employee 10,Finance,Manager,2021-11-19,112220.2,449.0,Remote,Full-time
+11,Employee 11,Sales,Lead,2021-09-23,57380.78,136.0,Tokyo,Part-time
+12,Employee 12,Marketing,Junior,2021-02-16,100217.39,179.0,Remote,Full-time
+13,Employee 13,Engineering,Lead,2015-01-21,104728.76,201.0,Remote,Contract
+14,Employee 14,Finance,Junior,2016-10-10,117864.13,484.0,Berlin,Full-time
+15,Employee 15,Finance,Lead,2020-11-07,106428.77,159.0,Remote,Contract
+16,Employee 16,Marketing,Manager,2017-11-08,50665.12,,New York,Full-time
+17,Employee 17,HR,Junior,2016-05-13,115767.88,360.0,Tokyo,Full-time
+18,Employee 18,Sales,Senior,2017-02-28,42392.22,314.0,Berlin,Full-time
+19,Employee 19,Engineering,Junior,2021-10-18,82933.97,,London,Full-time
+20,Employee 20,Engineering,Junior,2015-05-02,85876.92,291.0,Berlin,Full-time
+21,Employee 21,Finance,Lead,2021-01-04,52829.35,406.0,London,Part-time
+22,Employee 22,Finance,Junior,2015-04-05,41084.29,57.0,Berlin,Full-time
+23,Employee 23,Marketing,Lead,2020-10-22,47827.8,256.0,New York,Part-time
+24,Employee 24,Engineering,Manager,2020-09-27,89093.0,76.0,Tokyo,Full-time
+25,Employee 25,Engineering,Junior,2016-09-16,66438.97,77.0,Remote,Full-time
+26,Employee 26,Marketing,Senior,2017-06-04,47587.84,149.0,Berlin,Full-time
+27,Employee 27,Operations,Senior,2019-02-03,68204.6,341.0,Tokyo,Full-time
+28,Employee 28,Finance,Manager,2016-04-15,98170.46,,Tokyo,Full-time
+29,Employee 29,Marketing,Senior,2017-06-07,121635.27,34.0,Tokyo,Full-time
+30,Employee 30,Engineering,Lead,2015-05-01,85320.15,8.0,Tokyo,Full-time
+31,Employee 31,Sales,Junior,2018-09-03,107446.39,112.0,Tokyo,Full-time
+32,Employee 32,Engineering,Specialist,2016-07-21,105644.11,,Remote,Full-time
+33,Employee 33,HR,Junior,2017-06-19,138594.6,28.0,Remote,Full-time
+34,Employee 34,Sales,Junior,2015-12-08,59733.37,3.0,Berlin,Full-time
+35,Employee 35,Finance,Specialist,2023-02-28,92407.35,339.0,London,Full-time
+36,Employee 36,Engineering,Senior,2022-10-03,109501.27,26.0,Berlin,Full-time
+37,Employee 37,Operations,Senior,2016-06-02,97169.46,,Tokyo,Full-time
+38,Employee 38,Sales,Junior,2018-01-01,89537.57,146.0,London,Full-time
+39,Employee 39,Finance,Senior,2018-01-25,147080.49,258.0,Berlin,Full-time
+40,Employee 40,Finance,Lead,2020-05-26,143621.52,394.0,London,Full-time
+41,Employee 41,Sales,Lead,2017-03-27,107260.1,489.0,Remote,Full-time
+42,Employee 42,Marketing,Specialist,2016-01-12,88353.33,,Tokyo,Full-time
+43,Employee 43,Finance,Junior,2018-11-28,123092.03,,London,Full-time
+44,Employee 44,Engineering,Lead,2022-12-10,96422.82,101.0,New York,Full-time
+45,Employee 45,Engineering,Manager,2021-03-08,149512.66,471.0,Tokyo,Full-time
+46,Employee 46,Operations,Senior,2022-04-24,115453.1,,Remote,Contract
+47,Employee 47,Sales,Junior,2018-04-20,47497.61,,Remote,Full-time
+48,Employee 48,Engineering,Lead,2020-03-28,84210.17,182.0,Berlin,Full-time
+49,Employee 49,HR,Specialist,2020-07-23,120329.12,,New York,Full-time
+50,Employee 50,Engineering,Lead,2019-11-22,132660.62,198.0,London,Full-time
+51,Employee 51,Marketing,Manager,2020-09-30,129470.64,496.0,Berlin,Contract
+52,Employee 52,Engineering,Lead,2019-06-27,147496.15,458.0,Remote,Full-time
+53,Employee 53,HR,Junior,2017-03-01,93803.25,,London,Full-time
+54,Employee 54,Engineering,Specialist,2017-10-21,55407.37,160.0,Remote,Full-time
+55,Employee 55,HR,Specialist,2016-12-09,111746.75,,Remote,Part-time
+56,Employee 56,Marketing,Manager,2017-03-21,47782.38,449.0,New York,Full-time
+57,Employee 57,Finance,Junior,2022-09-15,147087.56,297.0,Tokyo,Full-time
+58,Employee 58,Engineering,Manager,2023-01-17,123438.64,,London,Full-time
+59,Employee 59,Operations,Manager,2018-02-25,148036.32,129.0,New York,Part-time
+60,Employee 60,Sales,Manager,2019-05-29,81497.83,,Remote,Contract
+61,Employee 61,Marketing,Lead,2016-02-26,41737.64,155.0,Remote,Full-time
+62,Employee 62,Sales,Senior,2021-07-18,97341.87,153.0,New York,Full-time
+63,Employee 63,Engineering,Lead,2021-08-03,53330.16,322.0,London,Full-time
+64,Employee 64,Sales,Junior,2018-06-30,114759.05,94.0,Remote,Full-time
+65,Employee 65,HR,Manager,2016-11-09,94730.66,449.0,London,Full-time
+66,Employee 66,Finance,Manager,2017-04-23,122879.17,50.0,New York,Full-time
+67,Employee 67,Sales,Senior,2023-02-05,72017.57,,Remote,Full-time
+68,Employee 68,Sales,Specialist,2020-06-21,131208.21,161.0,Berlin,Full-time
+69,Employee 69,Finance,Manager,2019-11-11,111590.26,351.0,Berlin,Full-time
+70,Employee 70,Marketing,Lead,2020-01-02,148648.07,240.0,Remote,Full-time
+71,Employee 71,Engineering,Manager,2019-10-02,59641.27,239.0,Tokyo,Full-time
+72,Employee 72,Sales,Junior,2021-09-08,45629.0,211.0,Remote,Full-time
+73,Employee 73,Engineering,Senior,2018-01-17,133615.49,468.0,Remote,Full-time
+74,Employee 74,Sales,Specialist,2018-07-29,77229.64,491.0,Remote,Part-time
+75,Employee 75,HR,Junior,2021-12-26,87437.1,46.0,New York,Full-time
+76,Employee 76,Engineering,Lead,2016-03-16,141823.51,315.0,Remote,Full-time
+77,Employee 77,Finance,Junior,2021-10-23,88476.65,403.0,Remote,Full-time
+78,Employee 78,Marketing,Manager,2019-04-18,72782.1,,New York,Full-time
+79,Employee 79,Engineering,Senior,2019-10-25,46544.5,66.0,Remote,Part-time
+80,Employee 80,Marketing,Manager,2017-03-29,88722.89,461.0,Berlin,Full-time
+81,Employee 81,Operations,Senior,2021-05-12,112044.67,151.0,Berlin,Full-time
+82,Employee 82,Engineering,Lead,2018-12-16,69609.26,,Remote,Full-time
+83,Employee 83,Sales,Junior,2019-03-12,118955.73,65.0,New York,Contract
+84,Employee 84,Marketing,Senior,2022-02-04,92609.03,4.0,Remote,Full-time
+85,Employee 85,Sales,Junior,2015-09-21,134391.8,391.0,Remote,Full-time
+86,Employee 86,Sales,Senior,2020-01-15,57791.12,236.0,London,Full-time
+87,Employee 87,Engineering,Manager,2016-11-16,123278.76,44.0,Tokyo,Part-time
+88,Employee 88,Marketing,Senior,2015-05-19,142580.78,,New York,Full-time
+89,Employee 89,Operations,Senior,2020-09-25,121553.77,333.0,Tokyo,Full-time
+90,Employee 90,Sales,Specialist,2017-11-02,84653.11,,London,Full-time
+91,Employee 91,Finance,Lead,2021-07-31,65350.13,421.0,Tokyo,Part-time
+92,Employee 92,Marketing,Manager,2019-08-06,50820.42,,Remote,Full-time
+93,Employee 93,Sales,Manager,2018-04-17,110660.67,170.0,Berlin,Full-time
+94,Employee 94,Operations,Junior,2021-10-09,55713.97,63.0,New York,Full-time
+95,Employee 95,Finance,Senior,2022-03-27,132213.44,346.0,New York,Full-time
+96,Employee 96,Engineering,Senior,2020-12-12,145681.11,368.0,Remote,Contract
+97,Employee 97,HR,Senior,2018-12-13,54936.81,,Tokyo,Full-time
+98,Employee 98,Operations,Manager,2019-06-20,81365.82,,New York,Full-time
+99,Employee 99,Engineering,Specialist,2015-05-03,143099.93,,London,Full-time
+100,Employee 100,Sales,Junior,2016-04-14,91777.5,254.0,London,Full-time
+101,Employee 101,Sales,Senior,2017-01-06,98895.77,,Tokyo,Full-time
+102,Employee 102,HR,Specialist,2018-08-14,122226.76,328.0,London,Full-time
+103,Employee 103,HR,Lead,2019-10-25,63158.68,155.0,Berlin,Full-time
+104,Employee 104,HR,Manager,2017-01-31,147706.4,369.0,Remote,Full-time
+105,Employee 105,Sales,Lead,2019-01-05,125897.19,4.0,New York,Full-time
+106,Employee 106,Operations,Manager,2017-10-01,57751.07,320.0,Remote,Full-time
+107,Employee 107,Engineering,Junior,2015-10-25,52217.65,59.0,Tokyo,Contract
+108,Employee 108,Engineering,Lead,2017-05-31,142844.96,,Remote,Part-time
+109,Employee 109,Sales,Junior,2022-05-14,115353.06,,New York,Full-time
+110,Employee 110,Operations,Junior,2019-03-03,44242.4,267.0,New York,Full-time
+111,Employee 111,Engineering,Junior,2019-03-04,55618.59,,Tokyo,Part-time
+112,Employee 112,Engineering,Lead,2016-08-17,45261.22,,New York,Full-time
+113,Employee 113,Operations,Lead,2018-07-11,147148.99,427.0,London,Full-time
+114,Employee 114,Operations,Lead,2016-05-15,94763.6,201.0,Remote,Full-time
+115,Employee 115,Sales,Senior,2015-02-09,90836.33,,Berlin,Full-time
+116,Employee 116,Operations,Junior,2018-07-28,145135.66,,Berlin,Full-time
+117,Employee 117,HR,Senior,2022-09-20,95509.96,95.0,Berlin,Full-time
+118,Employee 118,Sales,Manager,2015-02-14,96953.03,431.0,Tokyo,Full-time
+119,Employee 119,Sales,Lead,2023-01-15,148250.69,134.0,Berlin,Full-time
+120,Employee 120,Engineering,Specialist,2018-09-09,52257.54,349.0,Remote,Full-time
+121,Employee 121,Engineering,Manager,2017-05-25,148433.03,337.0,New York,Part-time
+122,Employee 122,HR,Junior,2020-03-21,58224.57,222.0,London,Full-time
+123,Employee 123,Sales,Junior,2021-05-13,92020.26,,Berlin,Full-time
+124,Employee 124,Finance,Senior,2018-08-10,77137.5,,Berlin,Full-time
+125,Employee 125,Finance,Lead,2017-08-10,145096.34,,Berlin,Full-time
+126,Employee 126,Engineering,Lead,2021-04-19,93405.36,124.0,London,Contract
+127,Employee 127,Operations,Manager,2015-09-29,42531.6,,Remote,Full-time
+128,Employee 128,Finance,Manager,2019-04-29,64386.02,280.0,Berlin,Full-time
+129,Employee 129,Sales,Manager,2018-03-07,87389.33,,New York,Full-time
+130,Employee 130,Finance,Specialist,2021-09-30,114402.94,149.0,Tokyo,Full-time
+131,Employee 131,Operations,Specialist,2017-05-19,101809.33,492.0,London,Full-time
+132,Employee 132,Sales,Junior,2020-11-29,133490.02,189.0,Remote,Full-time
+133,Employee 133,Operations,Junior,2017-06-09,131127.69,201.0,New York,Full-time
+134,Employee 134,Sales,Junior,2016-02-26,104956.02,410.0,London,Full-time
+135,Employee 135,Engineering,Lead,2021-04-16,102844.64,,London,Part-time
+136,Employee 136,Finance,Junior,2018-02-12,70598.12,218.0,Tokyo,Contract
+137,Employee 137,Finance,Senior,2023-01-12,145369.65,,Tokyo,Full-time
+138,Employee 138,HR,Manager,2021-10-25,48453.65,,Remote,Full-time
+139,Employee 139,Engineering,Lead,2022-07-12,83673.33,,Berlin,Contract
+140,Employee 140,HR,Specialist,2015-11-03,112691.95,298.0,Tokyo,Full-time
+141,Employee 141,HR,Manager,2021-06-08,144022.94,331.0,Remote,Full-time
+142,Employee 142,Engineering,Junior,2022-04-01,95168.27,337.0,London,Full-time
+143,Employee 143,Engineering,Specialist,2019-09-24,138551.13,22.0,Berlin,Full-time
+144,Employee 144,Finance,Specialist,2022-08-26,51527.98,182.0,New York,Full-time
+145,Employee 145,Marketing,Specialist,2019-11-18,98474.26,240.0,London,Contract
+146,Employee 146,Engineering,Manager,2018-07-25,74765.56,235.0,Remote,Full-time
+147,Employee 147,Sales,Lead,2018-08-04,127526.64,,New York,Part-time
+148,Employee 148,HR,Manager,2017-03-22,88949.43,184.0,London,Full-time
+149,Employee 149,Sales,Senior,2017-03-18,92277.77,441.0,Tokyo,Full-time
+150,Employee 150,Engineering,Junior,2015-07-23,47126.03,179.0,Remote,Full-time
+151,Employee 151,Sales,Lead,2020-07-16,88181.11,269.0,New York,Full-time
+152,Employee 152,Sales,Lead,2020-08-04,48891.16,33.0,Tokyo,Part-time
+153,Employee 153,Engineering,Junior,2015-07-11,72951.83,,New York,Full-time
+154,Employee 154,Engineering,Senior,2018-01-29,53956.96,,Berlin,Full-time
+155,Employee 155,Engineering,Specialist,2019-09-22,76792.9,289.0,Berlin,Full-time
+156,Employee 156,Sales,Junior,2016-05-03,65012.72,367.0,Remote,Full-time
+157,Employee 157,Operations,Specialist,2016-05-23,71369.79,72.0,New York,Full-time
+158,Employee 158,Sales,Junior,2020-01-29,56322.44,,Berlin,Full-time
+159,Employee 159,Finance,Manager,2016-12-01,88356.84,156.0,London,Full-time
+160,Employee 160,HR,Senior,2021-09-29,94733.41,35.0,London,Full-time
+161,Employee 161,Sales,Senior,2018-08-31,132031.25,331.0,Berlin,Full-time
+162,Employee 162,Engineering,Junior,2021-08-18,99270.79,493.0,Berlin,Full-time
+163,Employee 163,Operations,Senior,2019-04-18,65163.33,338.0,Remote,Full-time
+164,Employee 164,Engineering,Specialist,2017-08-26,120948.53,,Remote,Full-time
+165,Employee 165,Sales,Senior,2021-06-18,72697.14,260.0,London,Full-time
+166,Employee 166,Engineering,Senior,2015-03-29,123203.62,270.0,Tokyo,Full-time
+167,Employee 167,Engineering,Senior,2018-03-13,82588.05,,New York,Full-time
+168,Employee 168,Finance,Lead,2015-03-15,96504.26,302.0,Tokyo,Full-time
+169,Employee 169,Operations,Junior,2022-03-21,95413.11,179.0,Remote,Full-time
+170,Employee 170,Sales,Manager,2021-06-16,145119.94,425.0,Tokyo,Full-time
+171,Employee 171,Marketing,Manager,2015-01-20,56903.18,24.0,Remote,Full-time
+172,Employee 172,Marketing,Lead,2020-03-06,143241.12,,Tokyo,Part-time
+173,Employee 173,Operations,Lead,2018-03-10,101818.74,119.0,London,Full-time
+174,Employee 174,Engineering,Manager,2016-06-20,149305.74,,Remote,Part-time
+175,Employee 175,Finance,Specialist,2019-07-08,103045.21,,London,Full-time
+176,Employee 176,Engineering,Manager,2015-06-01,112201.37,244.0,Tokyo,Part-time
+177,Employee 177,HR,Manager,2020-12-25,122453.16,119.0,Berlin,Contract
+178,Employee 178,Marketing,Junior,2020-11-30,130396.81,414.0,Berlin,Full-time
+179,Employee 179,Operations,Manager,2015-06-10,92532.0,408.0,New York,Full-time
+180,Employee 180,Engineering,Manager,2018-10-13,114645.33,,Berlin,Full-time
+181,Employee 181,Finance,Senior,2022-03-26,107637.13,90.0,New York,Full-time
+182,Employee 182,Marketing,Lead,2015-03-08,84779.57,197.0,Tokyo,Full-time
+183,Employee 183,HR,Manager,2015-10-12,130287.74,216.0,New York,Full-time
+184,Employee 184,Engineering,Manager,2020-04-08,61169.34,32.0,New York,Contract
+185,Employee 185,Sales,Specialist,2016-01-25,58384.38,59.0,New York,Full-time
+186,Employee 186,Engineering,Manager,2019-08-28,121008.2,,London,Full-time
+187,Employee 187,Engineering,Junior,2023-02-10,110123.38,227.0,New York,Full-time
+188,Employee 188,Sales,Specialist,2018-05-17,74942.65,311.0,Remote,Full-time
+189,Employee 189,Sales,Manager,2018-01-30,109864.29,16.0,Tokyo,Full-time
+190,Employee 190,Engineering,Junior,2018-07-23,124771.19,165.0,London,Full-time
+191,Employee 191,Marketing,Lead,2018-11-17,63866.28,,Remote,Full-time
+192,Employee 192,Engineering,Manager,2019-06-28,103953.35,69.0,Tokyo,Full-time
+193,Employee 193,Engineering,Lead,2015-11-23,130713.25,294.0,London,Full-time
+194,Employee 194,Sales,Manager,2021-03-29,85236.24,101.0,Tokyo,Full-time
+195,Employee 195,Sales,Specialist,2018-07-06,102891.04,,Berlin,Full-time
+196,Employee 196,Finance,Specialist,2020-07-15,48638.93,147.0,Tokyo,Full-time
+197,Employee 197,Sales,Junior,2021-11-13,131351.56,,Berlin,Full-time
+198,Employee 198,HR,Senior,2015-07-12,127573.9,223.0,Berlin,Full-time
+199,Employee 199,Engineering,Junior,2019-05-31,90187.99,415.0,Tokyo,Full-time
+200,Employee 200,Operations,Manager,2018-05-07,53117.33,45.0,Berlin,Full-time
+201,Employee 201,Sales,Lead,2022-10-23,112643.87,323.0,London,Full-time
+202,Employee 202,Finance,Lead,2020-02-05,103027.81,50.0,Berlin,Contract
+203,Employee 203,Engineering,Manager,2020-07-13,141142.79,,New York,Full-time
+204,Employee 204,Sales,Senior,2022-03-10,70778.94,458.0,London,Full-time
+205,Employee 205,Marketing,Senior,2016-05-12,43555.91,,London,Full-time
+206,Employee 206,Engineering,Senior,2019-03-12,68021.36,291.0,London,Full-time
+207,Employee 207,Marketing,Manager,2021-12-06,87069.77,37.0,New York,Full-time
+208,Employee 208,Marketing,Specialist,2016-02-25,57098.89,350.0,New York,Full-time
+209,Employee 209,Operations,Specialist,2015-04-30,147770.84,467.0,New York,Full-time
+210,Employee 210,Marketing,Manager,2017-07-06,64463.01,271.0,New York,Full-time
+211,Employee 211,Engineering,Specialist,2015-07-15,114564.69,427.0,New York,Full-time
+212,Employee 212,Finance,Senior,2015-02-12,89952.4,,Remote,Full-time
+213,Employee 213,Finance,Specialist,2016-07-22,101066.26,257.0,Remote,Contract
+214,Employee 214,Sales,Manager,2016-03-06,142594.8,317.0,New York,Full-time
+215,Employee 215,HR,Specialist,2018-08-15,98470.92,437.0,London,Part-time
+216,Employee 216,Engineering,Specialist,2022-09-17,73574.91,,Berlin,Full-time
+217,Employee 217,Sales,Specialist,2023-02-14,64289.57,,Berlin,Full-time
+218,Employee 218,Marketing,Specialist,2019-11-20,138119.22,193.0,Remote,Full-time
+219,Employee 219,Sales,Manager,2017-07-16,148539.76,292.0,New York,Part-time
+220,Employee 220,Marketing,Junior,2016-11-28,67701.54,,Tokyo,Full-time
+221,Employee 221,Marketing,Specialist,2015-12-27,119412.71,153.0,Berlin,Full-time
+222,Employee 222,Marketing,Junior,2017-02-21,95632.77,,Berlin,Full-time
+223,Employee 223,Engineering,Manager,2023-02-13,116844.13,27.0,London,Contract
+224,Employee 224,HR,Lead,2019-02-19,146063.6,170.0,Berlin,Full-time
+225,Employee 225,Engineering,Junior,2021-01-10,70369.54,,Remote,Full-time
+226,Employee 226,HR,Manager,2015-01-21,121394.06,149.0,New York,Contract
+227,Employee 227,Finance,Lead,2022-09-20,88174.15,129.0,New York,Full-time
+228,Employee 228,Finance,Specialist,2015-08-04,111778.75,184.0,Berlin,Full-time
+229,Employee 229,Finance,Manager,2017-11-29,84731.71,,Tokyo,Full-time
+230,Employee 230,Sales,Senior,2015-06-26,117916.96,496.0,Remote,Part-time
+231,Employee 231,Marketing,Lead,2016-03-29,77125.17,,Berlin,Full-time
+232,Employee 232,Engineering,Senior,2015-07-16,93719.06,124.0,Remote,Part-time
+233,Employee 233,Marketing,Specialist,2018-05-31,117967.3,478.0,Tokyo,Contract
+234,Employee 234,Sales,Specialist,2015-11-04,44697.75,160.0,Remote,Full-time
+235,Employee 235,Marketing,Junior,2017-12-16,76089.85,30.0,Remote,Full-time
+236,Employee 236,Operations,Specialist,2018-09-10,100080.32,457.0,Remote,Part-time
+237,Employee 237,Marketing,Junior,2022-09-18,48154.87,,New York,Full-time
+238,Employee 238,Engineering,Lead,2021-11-14,117347.24,470.0,Tokyo,Full-time
+239,Employee 239,Sales,Senior,2019-04-04,129461.57,335.0,New York,Full-time
+240,Employee 240,HR,Lead,2018-01-10,57966.0,,London,Full-time
+241,Employee 241,Engineering,Senior,2022-11-01,120680.93,134.0,Berlin,Full-time
+242,Employee 242,Sales,Manager,2016-11-28,111082.01,,New York,Full-time
+243,Employee 243,Operations,Lead,2016-07-18,85196.63,31.0,Remote,Full-time
+244,Employee 244,Finance,Manager,2021-07-17,58148.69,,London,Full-time
+245,Employee 245,HR,Senior,2020-03-02,145036.62,376.0,Tokyo,Full-time
+246,Employee 246,Operations,Junior,2016-05-06,91041.21,388.0,Tokyo,Full-time
+247,Employee 247,Engineering,Lead,2016-06-01,60200.78,450.0,New York,Full-time
+248,Employee 248,HR,Lead,2018-07-31,118998.07,,Remote,Full-time
+249,Employee 249,Sales,Junior,2016-08-29,106868.78,413.0,Remote,Full-time
+250,Employee 250,HR,Junior,2021-07-20,129781.78,464.0,Tokyo,Full-time
+251,Employee 251,Sales,Specialist,2019-08-20,149570.64,428.0,Remote,Full-time
+252,Employee 252,Sales,Specialist,2022-02-21,44935.39,19.0,Berlin,Full-time
+253,Employee 253,Engineering,Senior,2020-01-05,121324.73,37.0,New York,Full-time
+254,Employee 254,Sales,Lead,2022-06-30,148804.4,307.0,New York,Full-time
+255,Employee 255,Engineering,Junior,2016-05-16,99205.48,476.0,Remote,Contract
+256,Employee 256,Engineering,Junior,2020-11-07,118727.23,,Tokyo,Full-time
+257,Employee 257,Engineering,Manager,2020-12-01,88522.16,485.0,Berlin,Full-time
+258,Employee 258,Sales,Specialist,2017-09-12,79245.11,,Berlin,Contract
+259,Employee 259,Sales,Manager,2021-06-25,116610.39,54.0,Berlin,Full-time
+260,Employee 260,Engineering,Junior,2020-05-11,148689.83,,London,Full-time
+261,Employee 261,HR,Lead,2022-06-01,50083.31,333.0,Remote,Full-time
+262,Employee 262,Sales,Lead,2020-06-30,86433.36,245.0,Berlin,Full-time
+263,Employee 263,Engineering,Manager,2018-02-23,143468.07,436.0,Remote,Full-time
+264,Employee 264,Finance,Specialist,2018-08-11,52407.81,117.0,Tokyo,Full-time
+265,Employee 265,Sales,Senior,2023-03-13,111602.66,,Tokyo,Full-time
+266,Employee 266,Engineering,Lead,2020-05-31,87318.13,,Tokyo,Full-time
+267,Employee 267,Marketing,Senior,2017-07-14,81458.17,416.0,London,Full-time
+268,Employee 268,Operations,Specialist,2016-01-12,63038.38,,Tokyo,Full-time
+269,Employee 269,Sales,Manager,2017-12-16,59396.77,195.0,Remote,Part-time
+270,Employee 270,Marketing,Specialist,2018-04-28,96791.54,378.0,New York,Full-time
+271,Employee 271,Finance,Junior,2022-12-23,81518.09,,New York,Full-time
+272,Employee 272,Marketing,Specialist,2015-12-06,94069.88,199.0,Remote,Full-time
+273,Employee 273,Engineering,Manager,2018-12-16,61553.12,357.0,New York,Contract
+274,Employee 274,Sales,Manager,2021-04-06,78522.19,,Berlin,Full-time
+275,Employee 275,Operations,Specialist,2017-09-19,149605.94,282.0,New York,Full-time
+276,Employee 276,Finance,Manager,2022-05-25,80487.79,,London,Contract
+277,Employee 277,Engineering,Junior,2022-04-04,85398.01,460.0,Tokyo,Full-time
+278,Employee 278,Sales,Senior,2017-04-23,42186.37,463.0,New York,Full-time
+279,Employee 279,Sales,Specialist,2022-10-17,81890.84,100.0,New York,Part-time
+280,Employee 280,Engineering,Manager,2015-11-16,123973.05,471.0,London,Full-time
+281,Employee 281,Marketing,Senior,2015-11-04,96715.65,,London,Full-time
+282,Employee 282,Engineering,Junior,2020-07-18,112275.0,,New York,Contract
+283,Employee 283,Engineering,Specialist,2015-09-04,101220.74,117.0,Berlin,Full-time
+284,Employee 284,Finance,Manager,2017-05-20,51604.02,386.0,New York,Full-time
+285,Employee 285,Marketing,Senior,2015-02-23,76535.88,407.0,Berlin,Full-time
+286,Employee 286,Engineering,Junior,2022-07-09,116365.64,24.0,Tokyo,Part-time
+287,Employee 287,Finance,Lead,2017-06-04,100273.28,8.0,Remote,Full-time
+288,Employee 288,Engineering,Manager,2020-04-01,114245.72,128.0,Tokyo,Full-time
+289,Employee 289,Finance,Junior,2019-04-27,79619.85,40.0,New York,Full-time
+290,Employee 290,Sales,Senior,2017-02-08,61305.8,,New York,Full-time
+291,Employee 291,HR,Specialist,2020-06-20,131279.54,145.0,Berlin,Full-time
+292,Employee 292,Operations,Senior,2016-03-04,81393.13,,London,Full-time
+293,Employee 293,Marketing,Specialist,2018-10-26,112051.21,336.0,Berlin,Full-time
+294,Employee 294,Marketing,Junior,2017-05-04,81937.1,150.0,London,Full-time
+295,Employee 295,Sales,Junior,2021-08-15,141997.89,,London,Full-time
+296,Employee 296,Engineering,Senior,2020-12-01,149113.32,337.0,London,Part-time
+297,Employee 297,Engineering,Senior,2020-10-06,111382.17,,London,Full-time
+298,Employee 298,Sales,Specialist,2018-07-07,106236.63,,New York,Full-time
+299,Employee 299,Finance,Manager,2018-07-01,132490.97,,Remote,Full-time
+300,Employee 300,Finance,Senior,2022-12-12,96785.5,254.0,Remote,Full-time
+301,Employee 301,Operations,Manager,2020-02-03,135645.65,417.0,Tokyo,Part-time
+302,Employee 302,Engineering,Manager,2022-05-08,85423.21,469.0,Tokyo,Full-time
+303,Employee 303,Engineering,Manager,2016-09-22,43508.68,228.0,Tokyo,Full-time
+304,Employee 304,Finance,Junior,2020-08-28,141924.94,483.0,Berlin,Full-time
+305,Employee 305,Marketing,Junior,2016-03-08,119368.13,283.0,Tokyo,Full-time
+306,Employee 306,HR,Manager,2016-06-16,96184.38,,Tokyo,Full-time
+307,Employee 307,Engineering,Manager,2017-06-15,143938.31,270.0,Tokyo,Part-time
+308,Employee 308,Marketing,Junior,2019-01-29,137544.48,164.0,New York,Full-time
+309,Employee 309,Sales,Specialist,2019-04-29,51926.86,258.0,Tokyo,Full-time
+310,Employee 310,Sales,Lead,2020-01-28,108683.72,,Remote,Full-time
+311,Employee 311,Engineering,Senior,2021-12-16,99191.46,211.0,New York,Full-time
+312,Employee 312,Engineering,Manager,2020-10-04,125412.11,319.0,London,Full-time
+313,Employee 313,Finance,Junior,2017-04-11,73084.47,41.0,Berlin,Part-time
+314,Employee 314,Engineering,Manager,2019-06-28,40892.72,,New York,Full-time
+315,Employee 315,Marketing,Manager,2017-02-08,60393.96,,New York,Full-time
+316,Employee 316,Engineering,Manager,2015-10-09,63203.46,119.0,Remote,Full-time
+317,Employee 317,Sales,Manager,2018-02-12,72055.8,284.0,Tokyo,Full-time
+318,Employee 318,Sales,Specialist,2019-09-29,80743.21,,London,Full-time
+319,Employee 319,Sales,Senior,2016-11-03,117721.03,418.0,Remote,Full-time
+320,Employee 320,Marketing,Senior,2022-09-11,48166.94,19.0,Remote,Part-time
+321,Employee 321,Sales,Junior,2018-06-12,93520.2,358.0,New York,Full-time
+322,Employee 322,Sales,Specialist,2021-06-22,94850.8,392.0,London,Full-time
+323,Employee 323,Finance,Specialist,2022-04-09,107745.68,59.0,Remote,Full-time
+324,Employee 324,Sales,Senior,2016-02-23,74160.22,,Berlin,Part-time
+325,Employee 325,Sales,Junior,2016-08-26,68576.78,139.0,Berlin,Full-time
+326,Employee 326,Operations,Specialist,2020-03-03,93227.34,,Remote,Full-time
+327,Employee 327,Engineering,Junior,2016-03-14,112556.88,424.0,New York,Full-time
+328,Employee 328,Sales,Senior,2016-03-27,44905.13,31.0,Berlin,Contract
+329,Employee 329,Sales,Manager,2017-09-12,72294.0,,New York,Full-time
+330,Employee 330,Engineering,Specialist,2015-03-09,126604.13,254.0,Tokyo,Full-time
+331,Employee 331,Engineering,Junior,2020-03-02,93260.85,,Tokyo,Full-time
+332,Employee 332,Sales,Manager,2017-02-05,144700.84,228.0,New York,Full-time
+333,Employee 333,Sales,Senior,2017-12-28,135429.59,,Remote,Full-time
+334,Employee 334,Operations,Lead,2015-04-28,77833.95,,Tokyo,Contract
+335,Employee 335,Engineering,Specialist,2020-05-04,119889.81,,Tokyo,Part-time
+336,Employee 336,Engineering,Specialist,2022-06-04,70173.93,27.0,Berlin,Full-time
+337,Employee 337,Marketing,Junior,2020-12-14,59282.61,17.0,Remote,Full-time
+338,Employee 338,Sales,Senior,2020-01-29,136912.24,179.0,New York,Full-time
+339,Employee 339,Engineering,Senior,2018-12-12,78527.42,466.0,Tokyo,Contract
+340,Employee 340,Operations,Specialist,2017-12-23,62375.98,458.0,Remote,Full-time
+341,Employee 341,Sales,Specialist,2016-04-29,146147.41,425.0,Tokyo,Full-time
+342,Employee 342,Operations,Junior,2021-03-04,43413.17,415.0,Berlin,Full-time
+343,Employee 343,Sales,Junior,2015-12-11,80358.93,111.0,Remote,Full-time
+344,Employee 344,Engineering,Lead,2018-12-22,44225.97,175.0,London,Full-time
+345,Employee 345,Sales,Manager,2019-11-03,95451.03,319.0,Berlin,Full-time
+346,Employee 346,Engineering,Junior,2017-05-18,84129.3,219.0,New York,Part-time
+347,Employee 347,Engineering,Manager,2016-09-08,119273.58,476.0,Remote,Full-time
+348,Employee 348,HR,Specialist,2019-06-14,144943.79,30.0,Tokyo,Full-time
+349,Employee 349,Engineering,Lead,2020-08-18,97165.77,284.0,Remote,Full-time
+350,Employee 350,Marketing,Lead,2019-10-31,71393.95,370.0,New York,Full-time
+351,Employee 351,HR,Lead,2020-09-11,135939.32,148.0,Remote,Full-time
+352,Employee 352,Sales,Senior,2018-09-28,106499.38,481.0,Tokyo,Full-time
+353,Employee 353,Engineering,Specialist,2015-08-06,100883.3,218.0,Berlin,Full-time
+354,Employee 354,Sales,Senior,2019-12-13,60743.21,291.0,Berlin,Full-time
+355,Employee 355,Engineering,Senior,2018-01-21,44465.07,134.0,Tokyo,Full-time
+356,Employee 356,Finance,Lead,2019-02-23,90754.54,,London,Full-time
+357,Employee 357,Sales,Senior,2016-02-05,98085.16,382.0,London,Full-time
+358,Employee 358,Operations,Specialist,2015-07-21,53980.31,122.0,Berlin,Part-time
+359,Employee 359,Finance,Specialist,2022-04-10,46533.63,,New York,Full-time
+360,Employee 360,Engineering,Senior,2019-04-16,63768.84,,Remote,Full-time
+361,Employee 361,Sales,Specialist,2023-03-18,46940.81,487.0,Tokyo,Full-time
+362,Employee 362,Finance,Manager,2019-09-27,46175.21,,New York,Full-time
+363,Employee 363,Finance,Senior,2017-03-05,88858.29,395.0,Remote,Full-time
+364,Employee 364,Sales,Lead,2018-04-19,129126.86,173.0,Berlin,Full-time
+365,Employee 365,Operations,Lead,2017-02-14,113038.71,20.0,Tokyo,Full-time
+366,Employee 366,Operations,Specialist,2019-07-08,114735.5,186.0,New York,Full-time
+367,Employee 367,Engineering,Specialist,2016-12-24,68868.02,,Remote,Part-time
+368,Employee 368,Finance,Lead,2021-08-30,41221.46,,Berlin,Full-time
+369,Employee 369,Engineering,Manager,2018-02-04,89571.13,396.0,Berlin,Full-time
+370,Employee 370,Engineering,Lead,2020-12-09,81483.66,64.0,Remote,Full-time
+371,Employee 371,Marketing,Senior,2021-10-24,144195.85,339.0,London,Full-time
+372,Employee 372,Sales,Lead,2020-07-14,47922.15,136.0,London,Contract
+373,Employee 373,HR,Junior,2020-10-25,125406.13,228.0,Remote,Full-time
+374,Employee 374,Sales,Manager,2019-11-11,82395.78,226.0,Remote,Full-time
+375,Employee 375,Engineering,Manager,2016-03-23,131258.18,,Remote,Full-time
+376,Employee 376,Finance,Lead,2022-08-22,94439.87,,Berlin,Full-time
+377,Employee 377,Sales,Junior,2015-07-24,130255.2,327.0,Tokyo,Contract
+378,Employee 378,Marketing,Senior,2022-04-01,91353.32,112.0,Berlin,Full-time
+379,Employee 379,Engineering,Lead,2017-10-16,84204.55,297.0,Berlin,Part-time
+380,Employee 380,Sales,Senior,2016-03-30,146007.93,142.0,London,Contract
+381,Employee 381,Finance,Junior,2017-06-18,80574.39,283.0,Remote,Full-time
+382,Employee 382,Marketing,Lead,2016-04-16,128583.0,33.0,Berlin,Full-time
+383,Employee 383,Engineering,Lead,2015-08-06,47373.59,133.0,Berlin,Full-time
+384,Employee 384,Sales,Senior,2015-05-27,46891.35,142.0,Remote,Full-time
+385,Employee 385,Sales,Lead,2021-06-14,88191.9,,Tokyo,Full-time
+386,Employee 386,Sales,Junior,2017-12-26,104412.72,117.0,London,Full-time
+387,Employee 387,Sales,Lead,2017-09-04,106938.63,76.0,New York,Part-time
+388,Employee 388,Engineering,Specialist,2015-09-27,44002.47,336.0,Berlin,Full-time
+389,Employee 389,Engineering,Junior,2020-12-19,116641.39,,Tokyo,Full-time
+390,Employee 390,Sales,Manager,2016-02-18,54291.86,,New York,Part-time
+391,Employee 391,Sales,Senior,2018-02-02,145087.95,,Remote,Full-time
+392,Employee 392,Engineering,Junior,2017-07-16,76690.36,441.0,New York,Full-time
+393,Employee 393,Finance,Manager,2021-12-15,68758.95,163.0,Remote,Full-time
+394,Employee 394,Engineering,Manager,2022-11-05,72039.26,,Tokyo,Full-time
+395,Employee 395,Sales,Junior,2023-01-11,143108.88,32.0,New York,Full-time
+396,Employee 396,Finance,Manager,2019-07-16,93112.53,133.0,London,Full-time
+397,Employee 397,Operations,Manager,2019-05-25,87814.77,9.0,Tokyo,Full-time
+398,Employee 398,Marketing,Specialist,2019-05-29,102248.8,440.0,New York,Full-time
+399,Employee 399,Engineering,Lead,2016-02-19,142383.81,277.0,Berlin,Full-time
+400,Employee 400,Engineering,Specialist,2017-06-19,73917.38,308.0,New York,Full-time
+401,Employee 401,Operations,Lead,2022-10-04,59890.2,,New York,Full-time
+402,Employee 402,Engineering,Manager,2018-01-03,105504.0,,London,Contract
+403,Employee 403,Operations,Lead,2020-07-21,94084.22,58.0,Tokyo,Full-time
+404,Employee 404,Sales,Specialist,2017-04-22,46816.51,122.0,Berlin,Full-time
+405,Employee 405,Marketing,Senior,2016-12-01,97413.11,,Tokyo,Full-time
+406,Employee 406,Finance,Senior,2017-04-13,101865.97,425.0,Tokyo,Full-time
+407,Employee 407,Finance,Lead,2018-11-24,116356.57,213.0,Berlin,Full-time
+408,Employee 408,HR,Senior,2022-02-21,149509.63,,Berlin,Contract
+409,Employee 409,Finance,Junior,2018-03-25,86373.9,145.0,London,Full-time
+410,Employee 410,HR,Senior,2022-12-01,96122.36,,Remote,Full-time
+411,Employee 411,Engineering,Lead,2021-09-08,48250.25,404.0,London,Full-time
+412,Employee 412,Engineering,Manager,2018-03-25,131474.69,500.0,Berlin,Part-time
+413,Employee 413,Engineering,Specialist,2015-01-13,50797.14,334.0,New York,Full-time
+414,Employee 414,Engineering,Senior,2016-01-22,142721.3,483.0,New York,Full-time
+415,Employee 415,Engineering,Lead,2017-01-28,78335.04,319.0,Tokyo,Full-time
+416,Employee 416,Engineering,Specialist,2020-08-23,77134.07,,Tokyo,Full-time
+417,Employee 417,Sales,Junior,2022-11-09,76146.99,149.0,Remote,Full-time
+418,Employee 418,Sales,Manager,2021-12-23,144553.86,467.0,Remote,Full-time
+419,Employee 419,Operations,Specialist,2020-05-06,147811.86,55.0,Remote,Full-time
+420,Employee 420,Sales,Specialist,2018-06-04,147056.45,414.0,Remote,Full-time
+421,Employee 421,Sales,Lead,2022-09-18,117526.59,367.0,New York,Full-time
+422,Employee 422,Engineering,Junior,2017-09-04,52216.4,261.0,Berlin,Full-time
+423,Employee 423,Marketing,Senior,2016-11-28,82499.84,365.0,Remote,Full-time
+424,Employee 424,Engineering,Junior,2018-07-14,71824.01,111.0,London,Full-time
+425,Employee 425,Sales,Manager,2022-08-23,117922.85,299.0,Remote,Contract
+426,Employee 426,Sales,Senior,2015-10-12,94191.99,,New York,Full-time
+427,Employee 427,Finance,Junior,2016-11-13,107815.15,196.0,Tokyo,Full-time
+428,Employee 428,Finance,Manager,2017-02-06,40960.42,333.0,London,Full-time
+429,Employee 429,Sales,Specialist,2018-09-22,126115.05,,Remote,Full-time
+430,Employee 430,HR,Specialist,2020-02-08,144725.7,,New York,Full-time
+431,Employee 431,Engineering,Specialist,2016-08-03,113631.06,115.0,Tokyo,Full-time
+432,Employee 432,HR,Specialist,2015-02-22,133713.11,295.0,Remote,Part-time
+433,Employee 433,Engineering,Senior,2022-06-21,92607.54,376.0,New York,Full-time
+434,Employee 434,Marketing,Specialist,2020-04-27,42222.89,376.0,New York,Full-time
+435,Employee 435,HR,Senior,2019-10-19,148951.61,,Berlin,Full-time
+436,Employee 436,Marketing,Senior,2018-09-30,46471.54,409.0,New York,Full-time
+437,Employee 437,Sales,Junior,2015-03-27,61205.16,,Remote,Full-time
+438,Employee 438,Engineering,Specialist,2016-12-28,45768.42,269.0,New York,Contract
+439,Employee 439,Finance,Lead,2017-12-16,108745.42,163.0,London,Full-time
+440,Employee 440,Engineering,Specialist,2015-11-12,104155.4,,New York,Part-time
+441,Employee 441,Marketing,Lead,2016-11-30,63063.66,151.0,New York,Full-time
+442,Employee 442,Finance,Specialist,2022-08-14,145231.86,169.0,London,Full-time
+443,Employee 443,Finance,Senior,2015-02-09,140483.49,,Remote,Contract
+444,Employee 444,Engineering,Specialist,2021-08-30,70779.11,186.0,Tokyo,Full-time
+445,Employee 445,Marketing,Specialist,2018-12-13,112475.12,,Berlin,Part-time
+446,Employee 446,Engineering,Specialist,2020-04-24,134075.67,498.0,Tokyo,Contract
+447,Employee 447,Sales,Specialist,2021-07-16,79577.79,,Remote,Part-time
+448,Employee 448,HR,Junior,2015-01-05,67894.07,,Remote,Full-time
+449,Employee 449,Finance,Junior,2020-06-23,68180.89,451.0,London,Part-time
+450,Employee 450,Marketing,Senior,2017-10-10,130250.21,41.0,Tokyo,Full-time
+451,Employee 451,Sales,Senior,2020-04-19,90937.72,259.0,New York,Full-time
+452,Employee 452,Sales,Lead,2016-03-24,118687.18,,London,Full-time
+453,Employee 453,Engineering,Senior,2015-07-05,111533.09,248.0,London,Full-time
+454,Employee 454,Marketing,Junior,2015-03-13,73684.83,230.0,Berlin,Full-time
+455,Employee 455,Engineering,Senior,2021-05-12,62888.44,118.0,London,Full-time
+456,Employee 456,Marketing,Lead,2022-08-17,53836.41,424.0,Tokyo,Full-time
+457,Employee 457,Sales,Lead,2018-04-05,42627.42,474.0,Remote,Full-time
+458,Employee 458,Engineering,Junior,2017-07-24,48938.21,398.0,Berlin,Full-time
+459,Employee 459,Engineering,Senior,2020-11-21,68187.13,346.0,New York,Full-time
+460,Employee 460,Engineering,Lead,2020-08-22,118495.96,71.0,Tokyo,Full-time
+461,Employee 461,Marketing,Senior,2016-11-16,57041.08,408.0,New York,Full-time
+462,Employee 462,Sales,Senior,2016-08-23,97573.49,,London,Full-time
+463,Employee 463,Finance,Junior,2016-01-20,66964.53,42.0,Tokyo,Full-time
+464,Employee 464,HR,Junior,2016-02-14,96299.08,259.0,Berlin,Full-time
+465,Employee 465,Finance,Senior,2018-06-01,122501.23,295.0,Berlin,Full-time
+466,Employee 466,Sales,Specialist,2018-10-06,69257.92,452.0,New York,Full-time
+467,Employee 467,Sales,Specialist,2020-01-28,78268.87,461.0,Remote,Part-time
+468,Employee 468,Engineering,Manager,2020-07-02,119530.06,,Berlin,Full-time
+469,Employee 469,Finance,Manager,2018-12-07,100097.19,86.0,New York,Full-time
+470,Employee 470,Finance,Manager,2021-02-13,50402.33,,Remote,Full-time
+471,Employee 471,Finance,Junior,2017-11-20,123396.97,,Tokyo,Full-time
+472,Employee 472,Sales,Senior,2022-06-10,70518.29,477.0,Berlin,Contract
+473,Employee 473,Finance,Lead,2020-06-15,82356.35,52.0,Berlin,Contract
+474,Employee 474,Finance,Senior,2017-11-04,66969.46,,New York,Part-time
+475,Employee 475,Sales,Senior,2019-02-01,99769.27,,Berlin,Full-time
+476,Employee 476,Engineering,Manager,2020-02-23,117854.51,354.0,New York,Full-time
+477,Employee 477,Engineering,Senior,2015-02-25,128353.8,,Berlin,Full-time
+478,Employee 478,Sales,Manager,2018-12-15,141433.45,,New York,Full-time
+479,Employee 479,Engineering,Senior,2018-05-18,79513.83,272.0,Berlin,Contract
+480,Employee 480,Finance,Lead,2022-12-18,142587.57,463.0,Tokyo,Full-time
+481,Employee 481,Finance,Specialist,2018-09-28,107865.02,66.0,Tokyo,Full-time
+482,Employee 482,Operations,Specialist,2020-10-22,82855.4,286.0,New York,Contract
+483,Employee 483,Engineering,Junior,2022-06-12,137602.35,,Tokyo,Contract
+484,Employee 484,Engineering,Lead,2021-09-06,103759.25,,New York,Part-time
+485,Employee 485,HR,Senior,2020-06-06,89971.19,423.0,New York,Full-time
+486,Employee 486,Engineering,Lead,2016-04-06,41265.17,303.0,London,Part-time
+487,Employee 487,Sales,Senior,2018-01-10,118925.87,56.0,Tokyo,Full-time
+488,Employee 488,HR,Lead,2022-09-09,48508.28,24.0,London,Full-time
+489,Employee 489,Marketing,Lead,2020-10-28,71833.21,,London,Full-time
+490,Employee 490,Sales,Specialist,2023-03-02,145786.38,487.0,Berlin,Part-time
+491,Employee 491,Sales,Lead,2022-03-05,57073.44,210.0,New York,Full-time
+492,Employee 492,Operations,Junior,2015-03-26,74296.28,380.0,Remote,Full-time
+493,Employee 493,Marketing,Senior,2016-08-28,142557.33,149.0,London,Full-time
+494,Employee 494,Engineering,Manager,2019-08-08,77145.22,359.0,Berlin,Full-time
+495,Employee 495,Operations,Lead,2017-06-21,76154.25,,Tokyo,Full-time
+496,Employee 496,Engineering,Manager,2022-05-24,111275.0,,Remote,Full-time
+497,Employee 497,Sales,Specialist,2016-08-03,54449.3,470.0,New York,Part-time
+498,Employee 498,Engineering,Manager,2019-01-03,147002.69,261.0,Berlin,Full-time
+499,Employee 499,Sales,Junior,2020-08-01,70252.49,,Remote,Full-time
+500,Employee 500,Sales,Junior,2015-05-07,126425.77,304.0,New York,Full-time

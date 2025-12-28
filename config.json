@@ -1,0 +1,34 @@
+{
+  "agent_settings": {
+    "output_directory": "output",
+    "default_sql_dialect": "postgresql",
+    "relationship_confidence_threshold": 50,
+    "max_profile_sample_size": 100000
+  },
+  "profiling_settings": {
+    "detect_semantic_types": true,
+    "calculate_distributions": true,
+    "identify_quality_issues": true,
+    "high_cardinality_threshold": 0.95,
+    "low_cardinality_threshold": 10
+  },
+  "schema_settings": {
+    "suggest_primary_keys": true,
+    "suggest_indexes": true,
+    "suggest_constraints": true,
+    "max_indexes_per_table": 5,
+    "pk_uniqueness_threshold": 99.9
+  },
+  "relationship_settings": {
+    "minimum_overlap_percentage": 50,
+    "check_name_similarity": true,
+    "high_confidence_threshold": 80,
+    "medium_confidence_threshold": 70
+  },
+  "export_settings": {
+    "include_comments": true,
+    "format_sql": true,
+    "generate_markdown": true,
+    "generate_json": true
+  }
+}

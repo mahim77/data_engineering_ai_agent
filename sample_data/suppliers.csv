@@ -1,0 +1,21 @@
+supplier_id,supplier_name,contact_person,email,country,rating,contract_start_date
+1,Supplier 1 Ltd.,Contact Person 1,supplier1@suppliers.com,China,3.6,2017-09-23
+2,Supplier 2 Ltd.,Contact Person 2,supplier2@suppliers.com,India,4.9,2020-05-18
+3,Supplier 3 Ltd.,Contact Person 3,supplier3@suppliers.com,USA,4.5,2018-07-05
+4,Supplier 4 Ltd.,Contact Person 4,supplier4@suppliers.com,India,4.2,2015-06-06
+5,Supplier 5 Ltd.,Contact Person 5,supplier5@suppliers.com,China,4.4,2016-03-06
+6,Supplier 6 Ltd.,Contact Person 6,supplier6@suppliers.com,Japan,4.4,2018-11-08
+7,Supplier 7 Ltd.,Contact Person 7,supplier7@suppliers.com,Japan,4.5,2017-05-09
+8,Supplier 8 Ltd.,Contact Person 8,supplier8@suppliers.com,USA,3.1,2017-02-07
+9,Supplier 9 Ltd.,Contact Person 9,supplier9@suppliers.com,China,3.8,2019-12-28
+10,Supplier 10 Ltd.,Contact Person 10,supplier10@suppliers.com,USA,3.6,2016-10-04
+11,Supplier 11 Ltd.,Contact Person 11,supplier11@suppliers.com,Germany,3.1,2018-07-21
+12,Supplier 12 Ltd.,Contact Person 12,supplier12@suppliers.com,India,3.8,2020-02-04
+13,Supplier 13 Ltd.,Contact Person 13,supplier13@suppliers.com,Germany,4.2,2017-07-12
+14,Supplier 14 Ltd.,Contact Person 14,supplier14@suppliers.com,Germany,3.4,2019-07-14
+15,Supplier 15 Ltd.,Contact Person 15,supplier15@suppliers.com,USA,3.6,2015-11-26
+16,Supplier 16 Ltd.,Contact Person 16,supplier16@suppliers.com,USA,4.3,2016-01-04
+17,Supplier 17 Ltd.,Contact Person 17,supplier17@suppliers.com,India,4.2,2016-09-03
+18,Supplier 18 Ltd.,Contact Person 18,supplier18@suppliers.com,USA,4.7,2015-01-21
+19,Supplier 19 Ltd.,Contact Person 19,supplier19@suppliers.com,USA,4.6,2020-01-25
+20,Supplier 20 Ltd.,Contact Person 20,supplier20@suppliers.com,USA,4.9,2016-01-01

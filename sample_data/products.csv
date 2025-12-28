@@ -1,0 +1,201 @@
+product_id,product_name,category,price,cost,stock_quantity,supplier_id,launch_date,is_active
+1,Product 1,Clothing,180.37,108.22,337,16.0,2019-08-07,True
+2,Product 2,Clothing,972.7,583.62,55,15.0,2022-05-15,True
+3,Product 3,Sports,454.33,272.6,186,13.0,2023-04-12,True
+4,Product 4,Sports,167.43,100.46,340,16.0,2021-11-15,True
+5,Product 5,Home & Garden,188.39,113.03,257,17.0,2018-02-24,True
+6,Product 6,Books,107.25,64.35,444,7.0,2022-10-03,True
+7,Product 7,Home & Garden,805.48,483.29,57,17.0,2022-10-01,True
+8,Product 8,Books,130.81,78.49,362,7.0,2021-09-10,True
+9,Product 9,Clothing,133.87,80.32,122,13.0,2022-11-29,True
+10,Product 10,Electronics,851.97,511.18,187,,2019-09-10,True
+11,Product 11,Home & Garden,351.16,210.7,229,17.0,2019-02-25,False
+12,Product 12,Home & Garden,40.55,24.33,167,3.0,2020-11-26,True
+13,Product 13,Books,61.38,36.83,419,7.0,2021-05-27,True
+14,Product 14,Clothing,150.75,90.45,113,17.0,2020-11-09,True
+15,Product 15,Clothing,221.26,132.76,251,7.0,2019-01-22,True
+16,Product 16,Books,668.49,401.09,106,1.0,2022-03-12,True
+17,Product 17,Clothing,165.75,99.45,36,17.0,2020-03-13,True
+18,Product 18,Sports,127.69,76.61,334,17.0,2019-08-29,True
+19,Product 19,Electronics,767.07,460.24,91,11.0,2021-08-16,False
+20,Product 20,Home & Garden,674.34,404.6,17,,2018-04-22,True
+21,Product 21,Electronics,440.97,264.58,353,15.0,2022-05-25,False
+22,Product 22,Home & Garden,553.82,332.29,62,11.0,2023-01-13,True
+23,Product 23,Sports,318.86,191.32,149,16.0,2022-06-14,False
+24,Product 24,Clothing,487.68,292.61,138,9.0,2023-05-10,True
+25,Product 25,Books,511.61,306.97,185,1.0,2019-05-06,True
+26,Product 26,Sports,393.36,236.02,184,16.0,2020-10-10,False
+27,Product 27,Electronics,907.51,544.51,204,9.0,2020-03-01,True
+28,Product 28,Books,25.9,15.54,259,19.0,2018-08-19,False
+29,Product 29,Clothing,784.35,470.61,213,12.0,2019-05-09,True
+30,Product 30,Sports,133.14,79.88,255,19.0,2020-10-20,True
+31,Product 31,Books,799.57,479.74,134,,2021-07-30,True
+32,Product 32,Sports,619.75,371.85,60,7.0,2021-05-01,False
+33,Product 33,Sports,844.85,506.91,362,14.0,2018-05-26,True
+34,Product 34,Clothing,106.54,63.92,309,19.0,2020-12-17,True
+35,Product 35,Home & Garden,563.39,338.03,87,19.0,2022-12-26,True
+36,Product 36,Books,506.08,303.65,323,2.0,2018-01-25,True
+37,Product 37,Clothing,709.13,425.48,475,9.0,2020-01-10,True
+38,Product 38,Sports,538.95,323.37,206,13.0,2023-03-28,True
+39,Product 39,Clothing,545.33,327.2,128,,2019-10-11,True
+40,Product 40,Home & Garden,435.3,261.18,310,3.0,2018-09-28,True
+41,Product 41,Books,315.75,189.45,2,11.0,2020-03-03,True
+42,Product 42,Home & Garden,487.44,292.46,461,14.0,2022-10-29,False
+43,Product 43,Electronics,127.31,76.39,421,8.0,2022-09-15,True
+44,Product 44,Books,961.9,577.14,241,18.0,2021-03-10,True
+45,Product 45,Home & Garden,717.27,430.36,120,19.0,2020-05-11,True
+46,Product 46,Sports,952.94,571.76,384,,2020-01-19,True
+47,Product 47,Books,234.46,140.68,101,2.0,2021-01-23,True
+48,Product 48,Books,880.55,528.33,37,8.0,2021-10-30,True
+49,Product 49,Clothing,810.7,486.42,340,6.0,2018-12-20,True
+50,Product 50,Sports,680.38,408.23,495,12.0,2022-04-12,False
+51,Product 51,Electronics,628.78,377.27,412,15.0,2020-08-22,True
+52,Product 52,Home & Garden,323.38,194.03,132,8.0,2023-05-09,False
+53,Product 53,Clothing,818.25,490.95,496,4.0,2022-04-27,False
+54,Product 54,Home & Garden,506.5,303.9,201,15.0,2018-05-30,True
+55,Product 55,Electronics,80.18,48.11,347,20.0,2018-02-04,True
+56,Product 56,Electronics,319.73,191.84,20,17.0,2021-04-17,True
+57,Product 57,Books,935.94,561.56,241,13.0,2018-05-19,True
+58,Product 58,Electronics,852.17,511.3,454,,2018-01-29,True
+59,Product 59,Home & Garden,982.09,589.25,450,2.0,2019-06-21,True
+60,Product 60,Sports,631.71,379.03,108,13.0,2019-03-18,True
+61,Product 61,Sports,255.03,153.02,302,13.0,2018-03-23,True
+62,Product 62,Books,171.19,102.71,83,15.0,2023-03-05,True
+63,Product 63,Home & Garden,195.05,117.03,82,20.0,2018-05-04,True
+64,Product 64,Home & Garden,29.6,17.76,290,,2023-04-27,False
+65,Product 65,Electronics,396.78,238.07,451,3.0,2022-06-05,True
+66,Product 66,Home & Garden,199.51,119.71,68,19.0,2020-03-26,True
+67,Product 67,Clothing,417.54,250.52,128,3.0,2020-11-03,True
+68,Product 68,Electronics,935.64,561.38,195,14.0,2019-08-10,True
+69,Product 69,Clothing,436.23,261.74,139,8.0,2021-07-11,True
+70,Product 70,Books,879.2,527.52,443,,2021-12-30,False
+71,Product 71,Sports,609.45,365.67,282,20.0,2020-10-23,True
+72,Product 72,Books,254.66,152.8,311,11.0,2022-04-21,True
+73,Product 73,Sports,362.3,217.38,233,11.0,2020-04-30,True
+74,Product 74,Books,93.08,55.85,22,11.0,2020-05-17,False
+75,Product 75,Home & Garden,340.13,204.08,152,2.0,2021-12-08,True
+76,Product 76,Clothing,680.77,408.46,276,17.0,2020-04-03,True
+77,Product 77,Sports,81.39,48.83,60,9.0,2018-06-18,True
+78,Product 78,Electronics,213.35,128.01,318,2.0,2021-08-04,True
+79,Product 79,Clothing,387.63,232.58,377,15.0,2021-01-03,True
+80,Product 80,Electronics,982.23,589.34,51,16.0,2021-01-06,True
+81,Product 81,Clothing,787.01,472.21,343,4.0,2021-06-15,False
+82,Product 82,Clothing,736.15,441.69,152,,2018-11-09,True
+83,Product 83,Books,125.03,75.02,236,,2019-07-23,True
+84,Product 84,Sports,783.19,469.91,310,5.0,2018-06-21,True
+85,Product 85,Sports,787.42,472.45,301,16.0,2019-09-27,True
+86,Product 86,Clothing,605.09,363.05,31,13.0,2018-06-11,True
+87,Product 87,Home & Garden,990.46,594.28,54,7.0,2020-11-13,True
+88,Product 88,Home & Garden,332.0,199.2,351,20.0,2023-03-02,False
+89,Product 89,Electronics,941.86,565.12,388,17.0,2019-02-21,True
+90,Product 90,Electronics,915.58,549.35,35,3.0,2023-06-19,True
+91,Product 91,Books,21.37,12.82,109,5.0,2022-07-13,True
+92,Product 92,Clothing,455.62,273.37,489,19.0,2018-11-15,True
+93,Product 93,Electronics,977.33,586.4,176,12.0,2021-01-03,True
+94,Product 94,Electronics,112.09,67.25,361,7.0,2019-11-01,True
+95,Product 95,Clothing,552.31,331.39,313,9.0,2020-03-11,True
+96,Product 96,Books,979.17,587.5,294,,2021-04-16,False
+97,Product 97,Electronics,559.94,335.96,335,17.0,2021-07-23,True
+98,Product 98,Books,197.92,118.75,96,16.0,2022-04-13,True
+99,Product 99,Sports,586.36,351.82,368,3.0,2022-09-06,True
+100,Product 100,Books,212.4,127.44,212,4.0,2021-08-23,False
+101,Product 101,Home & Garden,524.51,314.71,316,10.0,2021-10-26,True
+102,Product 102,Home & Garden,83.3,49.98,136,5.0,2021-08-10,True
+103,Product 103,Books,609.43,365.66,5,10.0,2018-05-16,True
+104,Product 104,Home & Garden,521.62,312.97,498,12.0,2019-09-28,True
+105,Product 105,Sports,742.76,445.66,108,10.0,2021-12-01,True
+106,Product 106,Clothing,634.39,380.63,34,13.0,2020-06-14,True
+107,Product 107,Home & Garden,554.11,332.47,38,,2022-02-03,True
+108,Product 108,Home & Garden,692.88,415.73,149,,2023-05-07,True
+109,Product 109,Books,152.5,91.5,424,8.0,2022-09-30,True
+110,Product 110,Sports,599.41,359.65,117,8.0,2019-05-04,True
+111,Product 111,Clothing,180.39,108.23,260,8.0,2018-04-29,True
+112,Product 112,Books,926.27,555.76,425,13.0,2019-05-16,True
+113,Product 113,Books,77.65,46.59,86,2.0,2018-06-26,False
+114,Product 114,Sports,436.07,261.64,464,12.0,2023-03-09,True
+115,Product 115,Clothing,698.84,419.3,75,10.0,2020-06-08,False
+116,Product 116,Sports,463.44,278.06,470,12.0,2018-08-26,True
+117,Product 117,Clothing,101.17,60.7,463,11.0,2020-07-17,True
+118,Product 118,Sports,557.85,334.71,450,15.0,2021-06-07,False
+119,Product 119,Books,645.22,387.13,413,16.0,2021-05-31,True
+120,Product 120,Books,706.75,424.05,312,17.0,2018-04-23,True
+121,Product 121,Electronics,379.53,227.72,382,2.0,2019-09-26,True
+122,Product 122,Home & Garden,568.02,340.81,213,18.0,2021-09-26,True
+123,Product 123,Sports,456.18,273.71,456,12.0,2022-02-27,True
+124,Product 124,Electronics,675.34,405.2,284,19.0,2021-09-09,True
+125,Product 125,Home & Garden,587.72,352.63,238,18.0,2022-02-25,True
+126,Product 126,Sports,530.5,318.3,164,17.0,2018-12-26,True
+127,Product 127,Clothing,257.03,154.22,86,6.0,2018-09-02,True
+128,Product 128,Home & Garden,12.0,7.2,140,15.0,2018-01-26,True
+129,Product 129,Books,182.34,109.4,159,,2021-12-20,True
+130,Product 130,Electronics,125.9,75.54,45,6.0,2018-10-09,True
+131,Product 131,Home & Garden,454.59,272.75,371,3.0,2021-12-07,False
+132,Product 132,Home & Garden,616.14,369.68,494,1.0,2018-01-24,True
+133,Product 133,Books,220.95,132.57,111,13.0,2018-12-02,False
+134,Product 134,Sports,939.67,563.8,406,14.0,2020-10-13,True
+135,Product 135,Clothing,16.62,9.97,44,13.0,2023-05-06,True
+136,Product 136,Books,774.58,464.75,400,4.0,2019-12-12,True
+137,Product 137,Clothing,628.95,377.37,246,7.0,2020-12-07,True
+138,Product 138,Sports,379.82,227.89,103,10.0,2020-11-25,True
+139,Product 139,Home & Garden,59.98,35.99,84,7.0,2022-05-23,True
+140,Product 140,Clothing,631.21,378.73,449,15.0,2022-08-12,True
+141,Product 141,Electronics,391.76,235.06,484,15.0,2022-01-16,False
+142,Product 142,Electronics,936.9,562.14,133,,2019-06-15,True
+143,Product 143,Books,546.57,327.94,107,6.0,2018-12-08,True
+144,Product 144,Sports,940.25,564.15,17,20.0,2020-02-01,True
+145,Product 145,Books,228.28,136.97,93,5.0,2018-09-17,True
+146,Product 146,Books,728.47,437.08,149,20.0,2022-03-16,True
+147,Product 147,Books,621.08,372.65,245,,2022-05-19,True
+148,Product 148,Electronics,742.01,445.21,288,1.0,2022-11-24,False
+149,Product 149,Electronics,222.52,133.51,413,8.0,2019-07-05,True
+150,Product 150,Books,668.34,401.0,208,1.0,2022-02-10,True
+151,Product 151,Electronics,503.06,301.84,125,5.0,2022-12-21,True
+152,Product 152,Sports,745.4,447.24,234,6.0,2018-08-30,True
+153,Product 153,Books,333.77,200.26,415,3.0,2022-04-29,True
+154,Product 154,Electronics,891.16,534.7,425,15.0,2023-01-17,True
+155,Product 155,Clothing,93.46,56.08,498,5.0,2018-03-02,True
+156,Product 156,Books,809.12,485.47,461,14.0,2019-11-18,True
+157,Product 157,Books,862.71,517.63,121,18.0,2022-07-11,True
+158,Product 158,Sports,819.08,491.45,137,16.0,2020-05-29,True
+159,Product 159,Home & Garden,517.6,310.56,494,6.0,2019-07-12,True
+160,Product 160,Home & Garden,444.0,266.4,114,14.0,2020-12-08,True
+161,Product 161,Sports,996.3,597.78,419,8.0,2018-05-11,True
+162,Product 162,Sports,236.88,142.13,161,7.0,2019-06-23,False
+163,Product 163,Sports,551.41,330.85,200,8.0,2021-12-29,False
+164,Product 164,Home & Garden,673.97,404.38,233,13.0,2023-06-20,True
+165,Product 165,Sports,703.86,422.32,27,6.0,2021-03-26,True
+166,Product 166,Electronics,211.98,127.19,10,18.0,2021-07-09,True
+167,Product 167,Books,657.45,394.47,205,2.0,2018-06-07,True
+168,Product 168,Books,820.19,492.11,166,,2020-10-13,False
+169,Product 169,Clothing,59.52,35.71,246,11.0,2020-07-21,True
+170,Product 170,Clothing,912.41,547.45,46,1.0,2020-11-12,False
+171,Product 171,Books,39.21,23.53,245,6.0,2020-01-08,False
+172,Product 172,Electronics,362.41,217.45,126,16.0,2018-04-24,True
+173,Product 173,Home & Garden,25.66,15.4,146,20.0,2020-10-20,True
+174,Product 174,Home & Garden,86.37,51.82,117,12.0,2022-10-26,True
+175,Product 175,Electronics,912.06,547.24,398,11.0,2021-03-06,False
+176,Product 176,Home & Garden,361.31,216.79,381,10.0,2018-12-08,True
+177,Product 177,Sports,430.52,258.31,411,3.0,2020-01-24,False
+178,Product 178,Books,223.19,133.91,151,13.0,2018-11-19,True
+179,Product 179,Books,601.12,360.67,71,3.0,2019-06-07,True
+180,Product 180,Electronics,598.86,359.32,362,15.0,2022-05-03,False
+181,Product 181,Home & Garden,378.48,227.09,136,16.0,2018-07-30,True
+182,Product 182,Clothing,339.7,203.82,174,13.0,2023-01-06,True
+183,Product 183,Clothing,886.11,531.67,288,,2021-03-21,True
+184,Product 184,Home & Garden,389.45,233.67,445,3.0,2021-10-12,True
+185,Product 185,Clothing,498.57,299.14,480,,2022-01-20,True
+186,Product 186,Electronics,290.47,174.28,18,11.0,2018-08-25,True
+187,Product 187,Electronics,788.9,473.34,194,19.0,2019-04-13,False
+188,Product 188,Home & Garden,403.47,242.08,329,11.0,2022-02-26,False
+189,Product 189,Clothing,518.47,311.08,423,16.0,2020-11-08,True
+190,Product 190,Electronics,260.82,156.49,174,,2018-01-06,True
+191,Product 191,Electronics,987.78,592.67,489,6.0,2018-04-01,True
+192,Product 192,Sports,298.58,179.15,448,14.0,2022-10-25,True
+193,Product 193,Sports,773.04,463.82,412,18.0,2022-11-03,False
+194,Product 194,Electronics,433.22,259.93,433,17.0,2018-01-26,True
+195,Product 195,Home & Garden,214.16,128.5,353,4.0,2019-05-16,True
+196,Product 196,Books,801.72,481.03,498,15.0,2018-04-05,True
+197,Product 197,Books,340.27,204.16,140,11.0,2020-08-24,True
+198,Product 198,Electronics,866.54,519.92,245,3.0,2020-01-16,True
+199,Product 199,Electronics,916.1,549.66,384,3.0,2020-02-24,True
+200,Product 200,Electronics,861.23,516.74,417,16.0,2023-02-28,True
